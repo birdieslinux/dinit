@@ -1,0 +1,2 @@
+debian/tmp/usr/sbin/*  /usr/lib/dinit/
+debian/tmp/usr/bin/*  /usr/lib/dinit/

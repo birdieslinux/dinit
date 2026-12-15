@@ -1,0 +1,5 @@
+/usr/lib/dinit/dinit  /usr/sbin/init
+/usr/lib/dinit/halt  /usr/sbin/halt
+/usr/lib/dinit/poweroff  /usr/sbin/poweroff
+/usr/lib/dinit/reboot  /usr/sbin/reboot
+/usr/lib/dinit/shutdown  /usr/sbin/shutdown

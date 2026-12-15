@@ -1,0 +1,6 @@
+/usr/lib/dinit/dinit  /usr/sbin/dinit
+/usr/lib/dinit/dinit  /usr/bin/dinit
+/usr/lib/dinit/dinit-check  /usr/bin/dinit-check
+/usr/lib/dinit/dinitctl  /usr/bin/dinitctl
+/usr/lib/dinit/dinit-monitor  /usr/bin/dinit-monitor
+/usr/lib/dinit/dinit /usr/sbin/dinit-init

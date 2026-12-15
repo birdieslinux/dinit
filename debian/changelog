@@ -1,0 +1,79 @@
+dinit (v0.23.1pre) UNRELEASED; urgency=medium
+
+  * Finally update it.
+
+ -- Saifanidk1 <saifan7787790@gmail.com>  Tue, 15 Dec 2026 22:22:22 +1000
+
+dinit (0.20.0-0experimental2) UNRELEASED; urgency=medium
+
+  * dinit executable linked to /bin for early non-init actions
+
+ -- ProwlerGr <Prowler73@gmail.com>  Wed, 03 Dec 2025 22:22:22 +1000
+
+dinit (0.20.0-0experimental1) UNRELEASED; urgency=medium
+
+  * update to 0.20.0
+
+ -- ProwlerGr <Prowler73@gmail.com>  Sat, 15 Nov 2025 22:22:22 +1000
+
+dinit (0.19.4-0experimental3) UNRELEASED; urgency=medium
+
+  * Updated maintaner scripts to skip update-grub on Live/Frugal systems
+
+ -- ProwlerGr <Prowler73@gmail.com>  Fri, 03 Oct 2025 22:22:22 +1000
+
+dinit (0.19.4-0experimental2) UNRELEASED; urgency=medium
+
+  * Resolved dependencies after official antiX boot module created..
+  
+ -- ProwlerGr <Prowler73@gmail.com>  Sat, 24 May 2025 22:22:22 +1000
+
+dinit (0.19.4-0experimental1) UNRELEASED; urgency=medium
+
+  * Updated to upstream 0.19.4 release.
+  
+ -- ProwlerGr <Prowler73@gmail.com>  Sat, 10 May 2025 22:22:22 +1000
+
+dinit (0.19.3-0experimental3) UNRELEASED; urgency=medium
+
+  * Updated dependency control for dinit-init & dinit-init-diversity (meta)packages.
+  * These will provide the user a fully bootable system with proper shutdown/poweroff options.
+  
+ -- ProwlerGr <Prowler73@gmail.com>  Sat, 26 Apr 2025 22:22:22 +1000
+
+dinit (0.19.3-0experimental2) UNRELEASED; urgency=medium
+
+  * Fixed manpage conflicts.
+
+ -- ProwlerGr <Prowler73@gmail.com>  Sat, 05 Apr 2025 22:22:22 +1000
+
+dinit (0.19.3-0experimental1) UNRELEASED; urgency=medium
+
+  * Updated to upstream 0.19.3 release.
+
+ -- ProwlerGr <Prowler73@gmail.com>  Fri, 04 Apr 2025 22:22:22 +1000
+
+dinit (0.19.1-2) unstable; urgency=medium
+
+  * new build following ProwlerGR set up
+
+ -- anticapitalista <antix@operamail.com>  Thu, 03 Apr 2025 21:03:50 +0300
+
+dinit (0.19.1-1) unstable; urgency=medium
+
+  * update to 0.19.1
+
+ -- anticapitalista <antix@operamail.com>  Mon, 17 Mar 2025 16:42:26 +0200
+
+dinit (0.16.1-1) unstable; urgency=medium
+
+  * Update to 0.16.1
+
+ -- Mobin Aydinfar <mobin@mobintestserver.ir>  Mon, 6 Mar 2023 19:08:23 +0330
+
+dinit (0.16.0-1) unstable; urgency=medium
+
+  * Initial release. Closes: #1029577
+  * Fix many things reported by lintian.
+
+ -- Mobin Aydinfar <mobin@mobintestserver.ir>  Mon, 26 Dec 2022 15:01:41 +0330
